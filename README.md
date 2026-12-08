@@ -18,4 +18,4 @@ The included software is the archived Pi build. The physical fixture uses a Type
 
 ## Repository
 
-https://github.com/jacobravenberg/drone-motor-test-fixture
+https://github.com/jacobravenberg/drone_motor_test_fixture
