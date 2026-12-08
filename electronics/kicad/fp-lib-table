@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "MD105D-15BI")(type "KiCad")(uri "${KIPRJMOD}/MD105D-15BI.pretty")(options "")(descr ""))
+)

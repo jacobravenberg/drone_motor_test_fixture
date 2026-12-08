@@ -1,0 +1,78 @@
+{
+  "fixture_name": "Drone Motor Test Fixture",
+  "sample_hz": 500,
+  "mcc128": {
+    "address": 1,
+    "mode": "DIFF",
+    "range": "BIP_10V"
+  },
+  "mcc134": {
+    "address": 0,
+    "channel": 0,
+    "thermocouple": "TYPE_K"
+  },
+  "channels": {
+    "thrust_n": {
+      "channel": 2,
+      "scale": 44.88187966129207,
+      "offset": -2.5142341059936264,
+      "source": "Load Out calibration from supplied workbook",
+      "measured_range_v": [
+        0.0788,
+        0.6018
+      ],
+      "input_transform": "magnitude"
+    },
+    "current_a": {
+      "channel": 0,
+      "scale": 5.74655,
+      "offset": -1.01497,
+      "source": "Bench calibration, 0–5 A"
+    },
+    "voltage_v": {
+      "channel": 1,
+      "scale": 5.09495,
+      "offset": 0.01699,
+      "source": "Final bench calibration, 0–25 V"
+    }
+  },
+  "esc": {
+    "gpio_bcm": 18,
+    "protocol": "servo_50hz",
+    "min_pulse_us": 1000,
+    "max_pulse_us": 2000,
+    "arming_seconds": 3.0
+  },
+  "limits": {
+    "max_throttle_pct": 100.0,
+    "ramp_up_pct_per_second": 10.0,
+    "max_current_a": 50.0,
+    "max_voltage_v": 50.0,
+    "min_voltage_v": 6.0,
+    "max_thrust_n": 200.0,
+    "max_temperature_c": 70.0,
+    "ui_timeout_seconds": 1.5,
+    "sensor_timeout_seconds": 1.5
+  },
+  "notes": "Confirm actual thermocouple type, wiring and operating limits on the fixture before testing.",
+  "filter": {
+    "kind": "moving_average",
+    "cutoff_hz": 2.0,
+    "window_m": 3
+  },
+  "test": {
+    "target_pct": 20.0,
+    "ramp_rate_pct_s": 5.0,
+    "hold_seconds": 5.0
+  },
+  "temperature_calibration": {
+    "kind": "exponential_bias",
+    "anchor_c": 30.66,
+    "bias_c": 0.7028081854457896,
+    "amplitude_c": 3.6084189948085967,
+    "decay_c": 13.174912523428759,
+    "input_min_c": 30.66,
+    "input_max_c": 75.54,
+    "reference": "Average heating plate and BSIDE; supplied temperature workbook A3:C48"
+  }
+}
