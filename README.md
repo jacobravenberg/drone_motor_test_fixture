@@ -9,7 +9,7 @@ ECE 4020 senior project. The fixture measures thrust, battery voltage, current a
 - [Code walkthrough](docs/Fixture-Code-Walkthrough.pdf) follows the archived Pi application line by line.
 - [GUI and data acquisition](software/drone-motor-test-fixture-pi/) contains the extracted Python source and Pi installation instructions.
 - [KiCad project](electronics/kicad/) includes the editable schematic, PCB, local converter footprint library and production outputs. DC/DC1 requires a corrected footprint for the MD205S-24 before another board order.
-- [Mechanical CAD](mechanical/fusion360/) is the destination for native Fusion archives.
+- [Mechanical CAD](mechanical/fusion360/) contains the native Fusion 360 monitor mount and eight STL exports.
 - [Calibration](docs/Calibration/), [component references](docs/Components/) and [project presentation and poster](project/) accompany the design.
 
 ## Software version
