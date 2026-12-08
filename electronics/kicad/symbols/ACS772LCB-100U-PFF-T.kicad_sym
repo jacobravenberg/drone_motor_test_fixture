@@ -1,0 +1,327 @@
+
+(kicad_symbol_lib (version 20211014) (generator kicad_symbol_editor)
+  (symbol "ACS772LCB-100U-PFF-T" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+    (property "Reference" "U" (id 0) (at -10.66 8.736 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Value" "ACS772LCB-100U-PFF-T" (id 1) (at -10.16 -91.44 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Footprint" "FixtureCustom:XDCR_ACS772LCB-100U-PFF-T" (id 2) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "PARTREV" "14" (id 4) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MANUFACTURER" "Allegro Microsystem" (id 5) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MAXIMUM_PACKAGE_HEIGHT" "7.10mm" (id 6) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "STANDARD" "Manufacturer Recommendations" (id 7) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (symbol "ACS772LCB-100U-PFF-T_0_0"
+      (rectangle (start -10.16 -88.9) (end 10.16 7.62)
+        (stroke (width 0.254)) (fill (type background))
+      )
+      (pin power_in line (at 15.24 5.08 180.0) (length 5.08)
+        (name "VCC"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "1"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -5.08 180.0) (length 5.08)
+        (name "GND"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "2"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin output line (at 15.24 0.0 180.0) (length 5.08)
+        (name "VIOUT"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "3"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 2.54 0) (length 5.08)
+        (name "IP+"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -43.18 0) (length 5.08)
+        (name "IP-"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 0.0 0) (length 5.08)
+        (name "IP+__1"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4_1"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -2.54 0) (length 5.08)
+        (name "IP+__2"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4_2"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -5.08 0) (length 5.08)
+        (name "IP+__3"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4_3"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -7.62 0) (length 5.08)
+        (name "IP+__4"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4_4"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -10.16 0) (length 5.08)
+        (name "IP+__5"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4_5"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -12.7 0) (length 5.08)
+        (name "IP+__6"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4_6"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -15.24 0) (length 5.08)
+        (name "IP+__7"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4_7"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -17.78 0) (length 5.08)
+        (name "IP+__8"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4_8"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -20.32 0) (length 5.08)
+        (name "IP+__9"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4_9"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -22.86 0) (length 5.08)
+        (name "IP+__10"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4_10"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -25.4 0) (length 5.08)
+        (name "IP+__11"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4_11"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -27.94 0) (length 5.08)
+        (name "IP+__12"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4_12"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -30.48 0) (length 5.08)
+        (name "IP+__13"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4_13"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -33.02 0) (length 5.08)
+        (name "IP+__14"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4_14"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -35.56 0) (length 5.08)
+        (name "IP+__15"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4_15"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -38.1 0) (length 5.08)
+        (name "IP+__16"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4_16"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -45.72 0) (length 5.08)
+        (name "IP-__1"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5_1"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -48.26 0) (length 5.08)
+        (name "IP-__2"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5_2"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -50.8 0) (length 5.08)
+        (name "IP-__3"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5_3"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -53.34 0) (length 5.08)
+        (name "IP-__4"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5_4"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -55.88 0) (length 5.08)
+        (name "IP-__5"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5_5"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -58.42 0) (length 5.08)
+        (name "IP-__6"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5_6"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -60.96 0) (length 5.08)
+        (name "IP-__7"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5_7"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -63.5 0) (length 5.08)
+        (name "IP-__8"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5_8"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -66.04 0) (length 5.08)
+        (name "IP-__9"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5_9"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -68.58 0) (length 5.08)
+        (name "IP-__10"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5_10"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -71.12 0) (length 5.08)
+        (name "IP-__11"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5_11"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -73.66 0) (length 5.08)
+        (name "IP-__12"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5_12"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -76.2 0) (length 5.08)
+        (name "IP-__13"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5_13"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -78.74 0) (length 5.08)
+        (name "IP-__14"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5_14"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -81.28 0) (length 5.08)
+        (name "IP-__15"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5_15"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -83.82 0) (length 5.08)
+        (name "IP-__16"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5_16"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+    )
+  )
+)

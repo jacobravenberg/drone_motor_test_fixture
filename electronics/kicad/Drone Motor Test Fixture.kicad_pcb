@@ -991,7 +991,7 @@
 			)
 		)
 	)
-	(footprint "ul_LF353N:8-DIP_ONS"
+	(footprint "FixtureCustom:8-DIP_ONS"
 		(layer "F.Cu")
 		(uuid "11f3656a-c404-4ee3-a2ea-0ecff40fe765")
 		(at 136.38 71.5)
@@ -2223,7 +2223,7 @@
 			)
 		)
 	)
-	(footprint "ACS772LCB-100U-PFF-T:XDCR_ACS772LCB-100U-PFF-T"
+	(footprint "FixtureCustom:XDCR_ACS772LCB-100U-PFF-T"
 		(layer "F.Cu")
 		(uuid "1e008c43-b03c-4b46-8454-dd3bcb282037")
 		(at 119 120.5 180)
@@ -5353,7 +5353,7 @@
 			)
 		)
 	)
-	(footprint "USB-A-SMT:CONN_A-USB A&slash_SMT_ASM"
+	(footprint "FixtureCustom:CONN_A-USB A&slash_SMT_ASM"
 		(layer "F.Cu")
 		(uuid "4f5834d2-19c7-4b19-91d4-142cd132cdf4")
 		(at 67.5 84 -90)
@@ -6824,7 +6824,7 @@
 			)
 		)
 	)
-	(footprint "pos12_reg:D2PAK3_ONS"
+	(footprint "FixtureCustom:D2PAK3_ONS"
 		(layer "F.Cu")
 		(uuid "5f9c4e6c-3fc1-4adf-8998-b2cdcd35224e")
 		(at 149.5 52)
@@ -7257,7 +7257,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "ul_LF353N:8-DIP_ONS"
+	(footprint "FixtureCustom:8-DIP_ONS"
 		(layer "F.Cu")
 		(uuid "624e2e55-293f-45aa-9654-d06ff3158e6c")
 		(at 146.69 100.69)
@@ -9130,7 +9130,7 @@
 			)
 		)
 	)
-	(footprint "Fuse:Drone_Motor_50A_FUSE"
+	(footprint "FixtureCustom:Drone_Motor_50A_FUSE"
 		(layer "F.Cu")
 		(uuid "815f2948-971b-4895-b3a3-3da832a6b821")
 		(at 93.5 135.5 -90)
@@ -11249,7 +11249,7 @@
 			)
 		)
 	)
-	(footprint "XT60-M:AMASS_XT60-M"
+	(footprint "FixtureCustom:AMASS_XT60-M"
 		(layer "F.Cu")
 		(uuid "8fc80ae0-4b6f-4f90-858c-84a0b0c7ddd4")
 		(at 111.5 151 -90)
@@ -12366,7 +12366,7 @@
 			)
 		)
 	)
-	(footprint "901200763:CONN03_901200763_MOL"
+	(footprint "FixtureCustom:CONN03_901200763_MOL"
 		(layer "F.Cu")
 		(uuid "bba3ecae-4603-436f-801a-a631a4661743")
 		(at 67 98.42 -90)
@@ -12731,7 +12731,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "901200763:CONN03_901200763_MOL"
+	(footprint "FixtureCustom:CONN03_901200763_MOL"
 		(layer "F.Cu")
 		(uuid "bcaefd1c-c5ff-474f-89a1-176f9f8d5275")
 		(at 171.5 147.58 90)
@@ -14523,7 +14523,7 @@
 			)
 		)
 	)
-	(footprint "neg12v_reg:T03B_TEX"
+	(footprint "FixtureCustom:T03B_TEX"
 		(layer "F.Cu")
 		(uuid "d45fcb1e-447f-4b6d-9a57-bd9d01c0e63d")
 		(at 108.92 68)
@@ -14953,7 +14953,7 @@
 			)
 		)
 	)
-	(footprint "XT60-M:AMASS_XT60-M"
+	(footprint "FixtureCustom:AMASS_XT60-M"
 		(layer "F.Cu")
 		(uuid "e2849526-c5a6-4894-b648-bdecba3efb74")
 		(at 126 151 -90)
@@ -17041,7 +17041,7 @@
 			)
 		)
 	)
-	(footprint "ul_LF353N:8-DIP_ONS"
+	(footprint "FixtureCustom:8-DIP_ONS"
 		(layer "F.Cu")
 		(uuid "ff42aaed-1af2-4f45-bb7a-1861a5ca82ee")
 		(at 112.19 88.5)

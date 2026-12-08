@@ -1,0 +1,1790 @@
+(footprint "Drone_Motor_50A_FUSE"
+	(version 20241229)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.13 -2.43 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Fuse"
+		(at 0.04 2.59 0)
+		(unlocked yes)
+		(layer "F.Fab")
+
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "~"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Fuse"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "*Fuse*")
+	(attr smd)
+	(fp_line
+		(start 6.9 6.36)
+		(end 6.9 5.36)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+
+	)
+	(fp_line
+		(start 6.9 5.36)
+		(end -6.84 5.36)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+
+	)
+	(fp_line
+		(start -6.81 -5.3)
+		(end 6.88 -5.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+
+	)
+	(fp_line
+		(start 6.88 -5.3)
+		(end 6.9 6.36)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+
+	)
+	(fp_line
+		(start -6.84 -6.3)
+		(end -6.81 -5.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+
+	)
+	(fp_rect
+		(start -19.5 -6.3)
+		(end -6.84 6.36)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+
+	)
+	(fp_rect
+		(start 6.9 -6.3)
+		(end 19.56 6.36)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+
+	)
+	(fp_rect
+		(start -21.86 -7.21)
+		(end 21.89 7.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+
+	)
+	(pad "1" thru_hole roundrect
+		(at -20.07 0.03 0)
+		(size 3 4.5)
+		(drill oval 1.75 3.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -18.5 -5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -18.5 -3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -18.5 -1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -18.5 0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -18.5 2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -18.5 4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -17.5 -4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -17.5 -2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -17.5 -0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -17.5 1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -17.5 3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -17.5 5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -16.5 -5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -16.5 -3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -16.5 -1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -16.5 0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -16.5 2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -16.5 4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -15.5 -4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -15.5 -2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -15.5 -0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -15.5 1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -15.5 3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -15.5 5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -14.5 -5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -14.5 -3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -14.5 -1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -14.5 0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -14.5 2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -14.5 4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -13.5 -4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -13.5 -2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -13.5 -0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -13.5 1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -13.5 3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -13.5 5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" smd rect
+		(at -13.17 0.03 0)
+		(size 12.5 12.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -12.5 -5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -12.5 -3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -12.5 -1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -12.5 0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -12.5 2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -12.5 4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -11.5 -4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -11.5 -2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -11.5 -0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -11.5 1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -11.5 3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -11.5 5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -10.5 -5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -10.5 -3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -10.5 -1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -10.5 0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -10.5 2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -10.5 4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -9.5 -4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -9.5 -2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -9.5 -0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -9.5 1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -9.5 3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -9.5 5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -8.5 -5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -8.5 -3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -8.5 -1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -8.5 0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -8.5 2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -8.5 4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -7.5 -4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -7.5 -2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -7.5 -0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -7.5 1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -7.5 3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole circle
+		(at -7.5 5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "1" thru_hole roundrect
+		(at -6.37 0.03 0)
+		(size 3 4.5)
+		(drill oval 1.75 3.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole roundrect
+		(at 6.33 0.03 0)
+		(size 3 4.5)
+		(drill oval 1.75 3.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+
+
+
+	)
+	(pad "2" thru_hole circle
+		(at 7.5 -5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 7.5 -3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 7.5 -1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 7.5 0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 7.5 2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 7.5 4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 8.5 -4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 8.5 -2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 8.5 -0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 8.5 1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 8.5 3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 8.5 5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 9.5 -5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 9.5 -3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 9.5 -1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 9.5 0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 9.5 2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 9.5 4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 10.5 -4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 10.5 -2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 10.5 -0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 10.5 1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 10.5 3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 10.5 5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 11.5 -5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 11.5 -3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 11.5 -1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 11.5 0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 11.5 2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 11.5 4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 12.5 -4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 12.5 -2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 12.5 -0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 12.5 1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 12.5 3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 12.5 5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" smd rect
+		(at 13.23 0.03 0)
+		(size 12.5 12.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 13.5 -5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 13.5 -3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 13.5 -1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 13.5 0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 13.5 2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 13.5 4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 14.5 -4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 14.5 -2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 14.5 -0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 14.5 1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 14.5 3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 14.5 5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 15.5 -5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 15.5 -3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 15.5 -1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 15.5 0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 15.5 2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 15.5 4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 16.5 -4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 16.5 -2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 16.5 -0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 16.5 1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 16.5 3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 16.5 5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 17.5 -5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 17.5 -3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 17.5 -1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 17.5 0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 17.5 2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 17.5 4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 18.5 -4.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 18.5 -2.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 18.5 -0.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 18.5 1.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 18.5 3.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole circle
+		(at 18.5 5.5 0)
+		(size 1 1)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+
+
+		(zone_connect 2)
+
+	)
+	(pad "2" thru_hole roundrect
+		(at 20.03 0.03 0)
+		(size 3 4.5)
+		(drill oval 1.75 3.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+
+
+		(zone_connect 2)
+
+	)
+	(embedded_fonts no)
+)

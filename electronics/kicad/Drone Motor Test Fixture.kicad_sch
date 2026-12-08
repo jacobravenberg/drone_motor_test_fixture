@@ -31,7 +31,7 @@
 					)
 				)
 			)
-			(property "Footprint" "T03B_TEX"
+			(property "Footprint" "FixtureCustom:T03B_TEX"
 				(at 0 0 0)
 				(effects
 					(font
@@ -217,7 +217,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "901200763:CONN03_901200763_MOL"
+			(property "Footprint" "FixtureCustom:CONN03_901200763_MOL"
 				(at 0 0 0)
 				(effects
 					(font
@@ -582,7 +582,7 @@
 					)
 				)
 			)
-			(property "Footprint" "ACS772LCB-100U-PFF-T:XDCR_ACS772LCB-100U-PFF-T"
+			(property "Footprint" "FixtureCustom:XDCR_ACS772LCB-100U-PFF-T"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1821,7 +1821,7 @@
 					)
 				)
 			)
-			(property "Footprint" "D2PAK3_ONS"
+			(property "Footprint" "FixtureCustom:D2PAK3_ONS"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2310,7 +2310,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "XT60-M:AMASS_XT60-M"
+			(property "Footprint" "FixtureCustom:AMASS_XT60-M"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2423,7 +2423,7 @@
 					)
 				)
 			)
-			(property "Footprint" "XT60-M:AMASS_XT60-M"
+			(property "Footprint" "FixtureCustom:AMASS_XT60-M"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2877,7 +2877,7 @@
 					)
 				)
 			)
-			(property "Footprint" "8-DIP_ONS"
+			(property "Footprint" "FixtureCustom:8-DIP_ONS"
 				(at 0 0 0)
 				(effects
 					(font
@@ -6604,7 +6604,7 @@
 				)
 			)
 		)
-		(property "Footprint" "XT60-M:AMASS_XT60-M"
+		(property "Footprint" "FixtureCustom:AMASS_XT60-M"
 			(at 59.69 121.92 0)
 			(effects
 				(font
@@ -6672,7 +6672,7 @@
 				)
 			)
 		)
-		(property "Footprint" "USB-A-SMT:CONN_A-USB A&slash_SMT_ASM"
+		(property "Footprint" "FixtureCustom:CONN_A-USB A&slash_SMT_ASM"
 			(at 33.02 125.73 0)
 			(effects
 				(font
@@ -7816,7 +7816,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ACS772LCB-100U-PFF-T:XDCR_ACS772LCB-100U-PFF-T"
+		(property "Footprint" "FixtureCustom:XDCR_ACS772LCB-100U-PFF-T"
 			(at 96.52 91.44 0)
 			(effects
 				(font
@@ -8069,7 +8069,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ul_LF353N:8-DIP_ONS"
+		(property "Footprint" "FixtureCustom:8-DIP_ONS"
 			(at 161.29 58.42 0)
 			(effects
 				(font
@@ -8225,7 +8225,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pos12_reg:D2PAK3_ONS"
+		(property "Footprint" "FixtureCustom:D2PAK3_ONS"
 			(at 209.55 36.83 0)
 			(effects
 				(font
@@ -8781,7 +8781,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "901200763:CONN03_901200763_MOL"
+		(property "Footprint" "FixtureCustom:CONN03_901200763_MOL"
 			(at 220.98 157.48 0)
 			(effects
 				(font
@@ -9089,7 +9089,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ul_LF353N:8-DIP_ONS"
+		(property "Footprint" "FixtureCustom:8-DIP_ONS"
 			(at 161.29 116.84 0)
 			(effects
 				(font
@@ -10070,7 +10070,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "XT60-M:AMASS_XT60-M"
+		(property "Footprint" "FixtureCustom:AMASS_XT60-M"
 			(at 76.2 144.78 0)
 			(effects
 				(font
@@ -10825,7 +10825,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Fuse:Drone_Motor_50A_FUSE"
+		(property "Footprint" "FixtureCustom:Drone_Motor_50A_FUSE"
 			(at 68.072 104.14 90)
 			(effects
 				(font
@@ -11296,7 +11296,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ul_LF353N:8-DIP_ONS"
+		(property "Footprint" "FixtureCustom:8-DIP_ONS"
 			(at 161.29 86.36 0)
 			(effects
 				(font
@@ -11720,7 +11720,7 @@
 				)
 			)
 		)
-		(property "Footprint" "T03B_TEX"
+		(property "Footprint" "FixtureCustom:T03B_TEX"
 			(at 96.52 41.91 0)
 			(effects
 				(font
@@ -12413,7 +12413,7 @@
 				)
 			)
 		)
-		(property "Footprint" "901200763:CONN03_901200763_MOL"
+		(property "Footprint" "FixtureCustom:CONN03_901200763_MOL"
 			(at 113.03 162.56 0)
 			(effects
 				(font
